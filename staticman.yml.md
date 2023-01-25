@@ -57,7 +57,7 @@ Note: There is no need to hit the `/connect` route in Staticman v3 because we're
 
 1. Create a GitLab bot account and obtain a personal access token with scopes `api` and `read_repository`.
 
-    ![required scopes for GitLab bot](images/staticman/gitlabBot.png)
+    ![required scopes for GitLab bot](https://user-images.githubusercontent.com/21353028/214514771-35dba3bf-7f8d-4661-acc3-880b928d8db9.png)
 
 2. Add your GitLab bot account as a **developer** to your GitLab repo for your static website.  This can be done by going to your project, then **Settings → Members → Invite member**, and finally searching for your GitLab bot.
 
@@ -80,11 +80,11 @@ Here're the necessary variables to get the instance running.
 | `GITLAB_TOKEN` | token of your GitLab bot (for v3 with a GitLab bot) |
 | `GITLAB_BASE_URL` | URL of your custom GitLab instance (for v3 with a custom GitLab instance other than GitLab.com) |
 
-![Heroku online dashboard](images/staticman/herokuDashboard.png)
+![Heroku online dashboard](https://user-images.githubusercontent.com/21353028/214514821-3579c0f8-11b9-49ef-b726-7544c5ef016b.png)
 
 To store a multi-line RSA private key, you may first input the environment variable name.  Then click the pen icon :pen: on the right in order to show a text area for editing.  A simple copy and paste would do, as shown in the screenshot below.
 
-![RSA private key setup](images/staticman/rsaPriv.png)
+![RSA private key setup](https://user-images.githubusercontent.com/21353028/214514855-7ce31883-2ba0-46c6-91fb-9472dddd4dc2.png)
 
 To know more about the API variables, the best way is to read https://github.com/eduardoboucas/staticman/blob/master/config.js.
 
