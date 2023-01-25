@@ -108,17 +108,17 @@ These are parameters that are native to the *Hugo Future Imperfect Slim* theme. 
   <dd>Defines the extended languages to load for Highlight.js syntax highlighting. By default, the <a href="https://highlightjs.org/download/">common languages</a> are included.</dd>
   <dt>viewMorePostsLink</dt>
   <dd>Defines where "See More" buttons link to.</dd>
-	<dd><img src="images/config/seeMore.jpg"></dd>
+        <dd><img src="https://user-images.githubusercontent.com/21353028/214511749-c13e5b0b-c8ae-4f28-9219-c14f1d10c810.jpg"></dd>
   <dt>readingTime</dt>
   <dd>Sets whether estimated reading time is added to post headers.</dd>
-	<dd><img src="images/config/readingTime.jpg"></dd>
+	<dd><img src="https://user-images.githubusercontent.com/21353028/214512501-1adede18-15f0-4206-a85e-66887b6cd77b.jpg"></dd>
   <dt>imageStretch</dt>
   <dd>Defines a sitewide default stretch parameter for header images. Supported values are "horizontal" or "h", and "vertical" or "v".</dd>
-	<dd><code>horizontal</code><br><img src="images/config/imageStretch-2.jpg" width="50%"><img src="images/config/imageStretch-h.jpg" width="50%"></dd>
-	<dd><code>vertical</code><br><img src="images/config/imageStretch-1.jpg" width="50%"><img src="images/config/imageStretch-v.jpg" width="50%"></dd>
+	<dd><code>horizontal</code><br><img src="https://user-images.githubusercontent.com/21353028/214512566-6f5ffa2f-740a-4ea8-aa62-670691962623.jpg" width="50%"><img src="https://user-images.githubusercontent.com/21353028/214512751-c1675bc4-78fb-44cb-97f9-cfab1e477723.jpg" width="50%"></dd>
+	<dd><code>vertical</code><br><img src="https://user-images.githubusercontent.com/21353028/214512860-4db438cc-a7d5-4f5b-94fa-4158b58ba370.jpg" width="50%"><img src="https://user-images.githubusercontent.com/21353028/214512866-8912969b-fcdd-43b8-a19f-4ca5bd37bf74.jpg" width="50%"></dd>
   <dt>socialShare</dt>
   <dd>Defines which social media share links appear. Options are twitter, facebook, reddit, linkedin, pinterest, and email.</dd>
-	<dd><img src="images/config/socialShare.jpg"></dd>
+	<dd><img src="https://user-images.githubusercontent.com/21353028/214513895-f70b8841-33e9-4812-9bff-609ef95206c6.jpg"></dd>
 </dl>
 
 ## `[params.meta]`
@@ -163,26 +163,26 @@ These are parameters that are native to the *Hugo Future Imperfect Slim* theme. 
 <dl>
   <dt>navbarTitle</dt>
   <dd>Defines the title in the navbar.</dd>
-	<dd><img src="images/config/navbarTitle.jpg"></dd>
+	<dd><img src="https://user-images.githubusercontent.com/21353028/214513087-3755cd02-d02a-4746-9e6f-d8c6907a046e.jpg"></dd>
   <dt>dynamicTitles</dt>
   <dd>Sets whether the navbarTitle adjusts to page.</dd>
-	<dd><img src="images/config/dynamicTitles.jpg"></dd>
+	<dd><img src="https://user-images.githubusercontent.com/21353028/214513143-43c8711e-1d72-4529-8f18-0e1656a27edf.jpg"></dd>
   <dt>searchMenu</dt>
   <dd>Sets whether there is a search menu globally accessible from the navbar.</dd>
-	<dd><img src="images/config/searchMenu.jpg"></dd>
+	<dd><img src="https://user-images.githubusercontent.com/21353028/214513326-a9e4c35f-53a5-4659-ae25-50f007a76c62.jpg"></dd>
   <dt>shareMenu</dt>
   <dd>Sets whether there is a share menu globally accessible from the navbar.</dd>
-	<dd><img src="images/config/shareMenu.jpg"></dd>
+	<dd><img src="https://user-images.githubusercontent.com/21353028/214513327-fe80d82c-f96d-41bf-a70a-34868f6b53a3.jpg"></dd>
   <dt>languageMenu</dt>
   <dd>Sets whether there is a language menu globally accessible from the navbar.</dd>
-	<dd><img src="images/config/languageMenu.jpg"></dd>
+	<dd><img src="https://user-images.githubusercontent.com/21353028/214513321-c8bf6dd5-0e26-4511-b339-f1a2cdd74c98.jpg"></dd>
 </dl>
 
 ## `[params.intro]`
 
 These are optional parameters related to the sidebar of the site. They are recommended, but not required for the theme to function properly. HTML **is** supported within the parameters.
 
-![Intro](images/config/intro.jpg)
+![Intro](https://user-images.githubusercontent.com/21353028/214513566-34d053ba-8c88-4f46-b2b4-e42c9de1c665.jpg)
 
 ```toml
 [params.intro]
@@ -236,20 +236,20 @@ These are optional parameters related to the sidebar of the site. They are recom
 <dl>
   <dt>about</dt>
   <dd>Defines text in the "About" area of the sidebar.</dd>
-	<dd><img src="images/config/about.jpg"></dd>
+	<dd><img src="https://user-images.githubusercontent.com/21353028/214514089-0a0aa4f8-8f88-40b6-858f-d874e995c50f.jpg"></dd>
   <dt>postAmount</dt>
   <dd>Defines the number of posts to display in the "Recent Posts" area of the sidebar.</dd>
-	<dd><img src="images/config/postAmount.jpg"></dd>
+	<dd><img src="https://user-images.githubusercontent.com/21353028/214514093-1f548e38-8337-4688-b7f7-376f3df3adad.jpg"></dd>
   <dt>categories</dt>
   <dd>Sets whether to display the "Categories" area of the sidebar.</dd>
-	<dd><img src="images/config/categories.jpg"></dd>
+	<dd><img src="https://user-images.githubusercontent.com/21353028/214514091-2ebf36d6-746c-4172-8687-7c0d1a99c466.jpg"></dd>
   <dt>categoriesByCount</dt>
   <dd>Sets whether to sort the categories by count.</dd>
 </dl>
 
 ## `[params.footer]`
 
-![Footer](images/config/footer.jpg)
+![Footer](https://user-images.githubusercontent.com/21353028/214514231-e0ad386c-b8fb-4daf-8f94-d02763a42d93.jpg)
 
 ```toml
 [params.footer]
@@ -268,7 +268,7 @@ These are optional parameters related to the sidebar of the site. They are recom
 
 *Hugo Future Imperfect Slim* comes with [Staticman](github.com/eduardoboucas/staticman) integration built-in. If Disque is enabled, it will take priority of Staticman. Feel free to check out both and decide which makes the most sense for your site. Please check [`staticman.yml`](staticman.yml) for additional settings.
 
-![Staticman](images/config/staticman.jpg)
+![Staticman](https://user-images.githubusercontent.com/21353028/214514404-6bec39e2-ce66-4e1c-95f7-c09e85eacf32.jpg)
 
 ```toml
 [params.staticman]
@@ -297,7 +297,7 @@ These are optional parameters related to the sidebar of the site. They are recom
 
 # Menu Parameters
 
-![Menu](images/config/menu.jpg)
+![Menu](https://user-images.githubusercontent.com/21353028/214514451-f0672b69-70f8-48e1-a258-20a00194ddeb.jpg)
 
 ```toml
 [menu]
@@ -375,7 +375,7 @@ If your language is not supported, we encourage you to create the apporiate lang
 
 These parameters create a link to your social media accounts. You should use your username unless another value is requested. There are affected by `socialAppearAtTop` and `socialAppearAtBottom`.
 
-![Social Parameters](images/config/social.jpg)
+![Social Parameters](https://user-images.githubusercontent.com/21353028/214514478-4d94e6e5-cdee-4ffa-92d1-a3cbc76f5502.jpg)
 
 ```toml
 [social]
