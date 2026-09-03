@@ -352,13 +352,13 @@ If your language is not supported, we encourage you to create the apporiate lang
 [Languages]
 
 	[Languages.en]
-		LanguageCode        = "en"
-		LanguageName        = "English"
+		locale              = "en"
+		label               = "English"
 		weight              = 1
 
 	[Languages.fr]
-		LanguageCode        = "fr"
-		LanguageName        = "Français"
+		locale              = "fr"
+		label               = "Français"
 		title               = "Hugo Future Imperfect Slim en français"
 		description         = "Un thème par HTML5 UP, porté par Julio Pescador. Simplifié et amélioré par Patrick Collins. Multilingue par StatnMap. Propulsé par Hugo."
 		weight              = 2
